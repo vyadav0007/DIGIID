@@ -1,0 +1,5 @@
+{
+  "AllowOrigins": ["https://d3uy3l5u43jp.cloudfront.net"],
+  "AllowMethods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  "AllowHeaders": ["Content-Type", "Authorization"]
+}

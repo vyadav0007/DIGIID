@@ -1,0 +1,7 @@
+{
+  "Name": "digiid-web-oac",
+  "Description": "OAC for DIGIID website private S3 origin",
+  "SigningProtocol": "sigv4",
+  "SigningBehavior": "always",
+  "OriginAccessControlOriginType": "s3"
+}

@@ -1,0 +1,37 @@
+{
+    "Name":  "digiid-security-headers",
+    "Comment":  "DIGIID security response headers",
+    "SecurityHeadersConfig":  {
+                                  "StrictTransportSecurity":  {
+                                                                  "AccessControlMaxAgeSec":  31536000,
+                                                                  "IncludeSubdomains":  true,
+                                                                  "Override":  true
+                                                              },
+                                  "ContentTypeOptions":  {
+                                                             "Override":  true
+                                                         },
+                                  "FrameOptions":  {
+                                                       "FrameOption":  "DENY",
+                                                       "Override":  true
+                                                   },
+                                  "XSSProtection":  {
+                                                        "ModeBlock":  true,
+                                                        "Override":  true,
+                                                        "Protection":  true
+                                                    },
+                                  "ReferrerPolicy":  {
+                                                         "ReferrerPolicy":  "strict-origin-when-cross-origin",
+                                                         "Override":  true
+                                                     }
+                              },
+    "CustomHeadersConfig":  {
+                                "Quantity":  1,
+                                "Items":  [
+                                              {
+                                                  "Header":  "Permissions-Policy",
+                                                  "Value":  "camera=(), microphone=(), geolocation=(), nfc=(self)",
+                                                  "Override":  true
+                                              }
+                                          ]
+                            }
+}

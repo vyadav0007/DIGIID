@@ -1,0 +1,16 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/secrets.json
+**/credentials.json
+
+# Python build/test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor and OS output
+.DS_Store
+Thumbs.db
